@@ -1,25 +1,24 @@
 import os
 
-# Luxury Vanilla Coffee Room Scent Recipe, v4
-# The 1:1 coffee-to-sugar ratio is the balance rule; v4 adds placement
-# for airflow, fridge storage and reuse, an evening decaf variant and
-# steam safety on top of the two-phase v3.
+# Luxury Vanilla Coffee Room Scent Recipe, v5
+# Make-ahead vanilla sugar, a visual temperature cue and the reason
+# for the salt join the balance rule, two phases, storage and dial.
 text = (
     "Velvet Vanilla Coffee Room Scent\n"
-    "Rule: equal coffee/sugar, vanilla last. Melt 1 tsp butter; "
-    "toast 12 g coffee, 12 g brown sugar, 1 tsp cocoa, 2 crushed "
-    "cardamom pods 60 seconds, caramel-dark. Add 500 ml "
-    "water; steam, never boil, 15 minutes. Off heat: 1 tsp (5 ml) "
-    "vanilla extract, 1 split pod, pinch salt, 2 strips orange peel; "
-    "steep 5 minutes. Strain into a heatproof bowl where air moves "
-    "gently; grounds in a cloth sachet for a drawer. Half for a "
-    "small room, double for a hall. Room scent only, never skin; "
-    "mind steam, pets, flames. Fridge, reheat next day; refresh "
-    "twice: 100 ml water, 1/2 tsp vanilla. "
-    "Evening: decaf, extra pod. Too bitter, "
-    "+1 tsp sugar; too sweet, +1 tsp coffee. Top orange-cardamom, "
-    "heart vanilla bean cream, base espresso-cocoa-brown butter: "
-    "plush, balanced, calm 3 hours."
+    "Rule: equal coffee/sugar, vanilla last. Overnight, bury 1 "
+    "split pod in 12 g brown sugar. Melt 1 tsp butter; toast 12 g "
+    "coffee, vanilla sugar, 1 tsp cocoa, 2 cardamom pods 60 seconds, "
+    "caramel-dark. Add 500 ml water; lazy steam, tiny "
+    "bubbles, 15 minutes. Off heat: 1 tsp vanilla extract, pod, "
+    "pinch salt (rounds bitterness), 2 strips orange peel; "
+    "steep 5 minutes. Strain into a warmed bowl; grounds in a "
+    "sachet for a drawer. Half small room, "
+    "double hall. Room scent only, never skin; mind steam, pets, "
+    "flames. Fridge, reheat next day; refresh twice: 100 ml water, "
+    "1/2 tsp vanilla. Evening: "
+    "decaf, extra pod. Bitter? +1 tsp sugar. Sweet? +1 tsp coffee. "
+    "Top orange-cardamom, heart vanilla cream, base espresso-cocoa-"
+    "brown butter: plush, balanced, calm 3 hours."
 )
 
 assert 1 <= len(text) <= 800, len(text)
