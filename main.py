@@ -1,20 +1,23 @@
 import os
 
-# Luxury Vanilla Coffee Room Scent Recipe
-# A balanced, reproducible kitchen simmer scent: vanilla leads softly,
-# coffee grounds it, and neither note is allowed to shout.
+# Luxury Vanilla Coffee Room Scent Recipe, v2
+# Twice the craft of v1: a toasted cocoa-cardamom base, vanilla layered
+# in late so it stays creamy, a refresh routine and a balance dial.
 text = (
     "Velvet Vanilla Coffee Room Scent\n"
-    "Dry-toast 2 tbsp (12 g) coarsely ground coffee with 1 tbsp brown sugar "
-    "in a small pan 60 seconds, until it smells like warm caramel. Add "
-    "500 ml water, 1 tsp vanilla extract, 1 split vanilla pod if you have "
-    "one and a pinch of salt: twice the coffee's weight in sweetness keeps "
-    "it plush, not bitter. Warm on the lowest heat until steaming, "
-    "never boiling, 20 minutes; top up with 100 ml hot water if it drops. "
-    "Pour into a heatproof bowl and set it in the room, away from skin, "
-    "pets and flames. Room scent only, never for skin. It smells like warm "
-    "vanilla cream folded through fresh espresso: sweet, roasted and calm, "
-    "with the coffee deepening the vanilla instead of covering it."
+    "Dry-toast 12 g coarse coffee, 12 g brown sugar, 1 tsp cocoa powder "
+    "and 2 crushed cardamom pods in a small pan 60 seconds, until "
+    "caramel-dark. Add 500 ml water; keep steaming, never boiling, "
+    "15 minutes. Off the heat stir in 1 tsp (5 ml) vanilla extract, "
+    "1 split vanilla pod, a pinch of salt and 2 strips of orange peel; "
+    "steep 5 minutes: late vanilla stays creamy, not cooked away. "
+    "Strain into a heatproof bowl. Room scent only, "
+    "never for skin; keep from pets and flames. Refresh twice: reheat "
+    "gently with 100 ml water and 1/2 tsp vanilla. Too bitter, add "
+    "1 tsp sugar; too sweet, add 1 tsp coffee. It smells like vanilla "
+    "bean cream over espresso, cocoa and warm spice under a whisper of "
+    "citrus: plush and balanced, no note shouting, hotel-lobby calm "
+    "for about 3 hours."
 )
 
 assert 1 <= len(text) <= 800, len(text)
